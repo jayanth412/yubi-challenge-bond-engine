@@ -65,7 +65,7 @@ Caches trade memory for latency. At 10× load:
 Not modelled: ex-coupon, volatility calibration, callable floaters, live feeds.
 
 ## 8. AI Assistance Audit Log
-
+**Tool:** Claude (Anthropic; configured model `claude-sonnet-5-5`) The defects below were AI-written and AI-detected during that session.
 
 1. **Earned coupon cancelled.** A weekend-rolled coupon paid after a call date was removed by the lattice's `min`, undervaluing a test bond by 5.9 per 100. Found in code review, reproduced by hand calculation; fixed by ordering the exercise after earned payments.
 2. **Coupon counted twice.** A "preceding" roll paid a coupon before a call, and the strike added accrued interest again. Found by the brute-force cross-check; the strike now excludes it.
