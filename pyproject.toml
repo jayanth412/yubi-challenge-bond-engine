@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bondengine"
+version = "1.0.0"
+description = "Deterministic bond pricing engine"
+requires-python = ">=3.11"
+dependencies = []  # standard library only
+
+[tool.setuptools.packages.find]
+where = ["src"]
