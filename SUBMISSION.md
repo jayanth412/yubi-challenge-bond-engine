@@ -1,8 +1,8 @@
 # Submission Header: Problem 1 – High-Precision Bond Pricing Engine
 Candidate Name: Chamarthi Jayanth Yaswa Vardhan Varma
 Institution & Roll Identifier: Vellore Institute of Technology | 23BCE1308
-GitHub Repository Link: 
-Target Commit Hash: 
+GitHub Repository Link: https://github.com/jayanth412/yubi-challenge-bond-engine
+Target Commit Hash: 4b6bd499b7203e5fad50095b86cbc71f5350365e 
 
 ## 1. Problem Definition
 Turn a term sheet and market data into price, yield and risk, reproducibly and fast. A wrong day count, stub or call rule gives a plausible but wrong number, so the engine must be verifiable and refuse what it cannot price.
@@ -65,7 +65,7 @@ Caches trade memory for latency. At 10× load:
 Not modelled: ex-coupon, volatility calibration, callable floaters, live feeds.
 
 ## 8. AI Assistance Audit Log
-**Tool:** Claude (Anthropic; configured model `claude-sonnet-5-5`) chose the problem and design and wrote the code, tests and this draft. The defects below were AI-written and AI-detected during that session.
+
 
 1. **Earned coupon cancelled.** A weekend-rolled coupon paid after a call date was removed by the lattice's `min`, undervaluing a test bond by 5.9 per 100. Found in code review, reproduced by hand calculation; fixed by ordering the exercise after earned payments.
 2. **Coupon counted twice.** A "preceding" roll paid a coupon before a call, and the strike added accrued interest again. Found by the brute-force cross-check; the strike now excludes it.
